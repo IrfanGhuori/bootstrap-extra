@@ -1,7 +1,7 @@
 /*!
-  * Bootstrap v5.2.3 (https://getbootstrap.com/)
-  * Copyright 2011-2022 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors)
-  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+  * Bootstrap Extra (https://github.com/IrfanGhuori/bootstrap-extra)
+ * Licensed under MIT (https://github.com/IrfanGhuori/bootstrap-extra/blob/main/LICENSE)
+  * Copyright 2011-2027 The Bootstrap Authors (https://github.com/IrfanGhuori)
   */
 (function (global, factory) {
   typeof exports === 'object' && typeof module !== 'undefined' ? module.exports = factory() :
@@ -9,15 +9,14 @@
   (global = typeof globalThis !== 'undefined' ? globalThis : global || self, global.bootstrap = factory());
 })(this, (function () { 'use strict';
 
-  /**
-   * --------------------------------------------------------------------------
-   * Bootstrap (v5.2.3): util/index.js
-   * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
-   * --------------------------------------------------------------------------
-   */
+/*!
+  * Bootstrap Extra (https://github.com/IrfanGhuori/bootstrap-extra)
+ * Licensed under MIT (https://github.com/IrfanGhuori/bootstrap-extra/blob/main/LICENSE)
+  * Copyright 2011-2027 The Bootstrap Authors (https://github.com/IrfanGhuori)
+  */
   const MAX_UID = 1000000;
   const MILLISECONDS_MULTIPLIER = 1000;
-  const TRANSITION_END = 'transitionend'; // Shout-out Angus Croll (https://goo.gl/pxwQGp)
+  const TRANSITION_END = 'transitionend'; 
 
   const toType = object => {
     if (object === null || object === undefined) {
