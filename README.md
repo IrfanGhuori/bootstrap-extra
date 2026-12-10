@@ -1,67 +1,117 @@
 # ✨ Bootstrap Extra 8.0
 
-### Give your Bootstrap projects a fresh, modern look.
+### More Style. More Possibilities.
 
-**Bootstrap Extra** is a collection of enhanced UI components, visual effects, and useful frontend features built around Bootstrap 5.x.
+**Bootstrap Extra** is a collection of modern UI components, visual effects, animations, and additional frontend utilities designed to enhance your web development experience.
 
-It brings redesigned components, beautiful backgrounds, interactive effects, and additional styling options to your web projects.
+Built around Bootstrap 5.x, Bootstrap Extra brings creative styling possibilities and reusable frontend enhancements to your projects.
 
-[Explore Repository](https://github.com/IrfanGhuori/bootstrap-extra) · [Report an Issue](https://github.com/IrfanGhuori/bootstrap-extra/issues)
+Whether you're building a simple website, a React application, a Vite project, or a Laravel application, Bootstrap Extra can help you create more attractive and interactive user interfaces.
+
+<p align="center">
+  <a href="https://irfanghuori.github.io/bootstrap-extra/"><strong>🚀 Live Demo</strong></a> ·
+  <a href="https://github.com/IrfanGhuori/bootstrap-extra"><strong>GitHub Repository</strong></a> ·
+  <a href="https://github.com/IrfanGhuori/bootstrap-extra/issues"><strong>Report an Issue</strong></a>
+</p>
 
 ---
 
-## 🚀 Features
+## 🏷️ Technology & Compatibility
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery">
+</p>
+
+**Compatible with:**
+- HTML, CSS and JavaScript projects
+- Bootstrap 5.x projects
+- React applications
+- Vite-powered applications
+- Laravel 13+ applications
+- Custom frontend and backend projects
+
+*Bootstrap Extra is a frontend enhancement library, not a framework-specific package. Integration requirements depend on your project's asset and dependency setup.*
+
+---
+
+## 🚀 Key Features
 
 ### 🎨 Modern UI Components
+
 - Redesigned Buttons and Checkboxes
 - Modern Cards and Badges
-- Redesigned Navigation Bars
-- Custom Alerts and Modals
+- Custom Navigation Bars
+- Enhanced Alerts and Modals
 - Redesigned Tooltips
 - Custom Page Titles
 
 ### 🌈 Visual Effects
-- Unlimited Background Colors
+
+- Unlimited Background Color Options
 - Custom Page Cover Images
 - Glassmorphism Background Effects
 - 44 Image Hover Effects
 - 16 Shadow Effects
-- Page Loading Animations
+- Beautiful Page Loading Animations
 
 ### ⚡ Interactive Features
+
 - YouTube and Vimeo Video Modals
 - Notification Sounds
 - Text Limitation Controls
 - Automatic Broken Image Replacement
+- Additional Interactive UI Utilities
 
 ### 🔤 Icon & Font Libraries
+
 - Font Awesome
 - Flat Icons
 - Simple Line Icons
 
 ---
 
+## 💻 Framework Compatibility
+
+Bootstrap Extra is designed to work with different frontend environments.
+
+| Environment             | Compatibility         |
+| ----------------------- | --------------------- |
+| HTML / CSS / JavaScript | Supported             |
+| Bootstrap 5.x           | Supported             |
+| React                   | Integration supported |
+| Vite                    | Integration supported |
+| Laravel 13+             | Integration supported |
+| Custom Projects         | Integration supported |
+
+You can integrate its frontend assets into your existing project without changing your entire application architecture.
+
+---
+
 ## 📦 Getting Started
 
-### 1. Download
-
-Download the repository as a ZIP file or clone it:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/IrfanGhuori/bootstrap-extra.git
 ```
 
-### 2. Explore
+### 2. Open the Project
 
-Open the project directory and explore the available HTML examples and component folders.
+Navigate to the downloaded project directory and explore its available examples and resources.
 
-### 3. Integration
+### 3. Integrate into Your Project
 
-Bootstrap Extra is designed around Bootstrap 5.x and uses jQuery for additional class handling.
+Include the relevant Bootstrap Extra CSS and JavaScript files in your application.
 
-Make sure your project includes the required Bootstrap and jQuery dependencies before integrating the relevant components.
+Make sure Bootstrap 5.x and the required jQuery dependencies are available where needed.
 
-Refer to the repository's source files and examples for the correct CSS and JavaScript assets.
+For React, Vite, and Laravel projects, configure the assets according to your existing build system.
+
+Refer to the repository's source files and examples for the correct integration paths.
 
 ---
 
@@ -89,29 +139,41 @@ bootstrap-extra/
 └── README.md
 ```
 
-*The structure above highlights the main directories and selected examples.*
+*Selected examples and directories. Refer to the repository for the complete structure.*
 
 ---
 
-## 🖥️ Live Preview
+## 🌐 Quick Demo
 
-Explore the repository to see the available component demonstrations and visual effects.
+Want to see Bootstrap Extra in action?
 
-**[Browse Bootstrap Extra on GitHub](https://github.com/IrfanGhuori/bootstrap-extra)**
+<p align="center">
+  <a href="https://irfanghuori.github.io/bootstrap-extra/">
+    <img src="https://img.shields.io/badge/OPEN-LIVE_DEMO-7952B3?style=for-the-badge&logo=github&logoColor=white" alt="Open Live Demo">
+  </a>
+</p>
+
+[**Explore Bootstrap Extra Live Demo**](https://irfanghuori.github.io/bootstrap-extra/)
 
 ---
 
 ## 🤝 Contributions & Feedback
 
-Suggestions, improvements, and bug reports are welcome.
+Your suggestions and contributions are welcome!
 
-If you find an issue or have an idea for a new feature, please open an issue in the repository.
+- Report bugs through GitHub Issues.
+- Suggest new components and improvements.
+- Share your ideas for future releases.
+
+Let's make frontend development more creative and enjoyable.
 
 ---
 
 ## 📜 License
 
-This project is distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -119,8 +181,14 @@ This project is distributed under the **MIT License**. See [LICENSE](LICENSE) fo
 
 **Irfan Ghuori**
 
+Full-Stack Web Developer
+
 Created with passion for modern web development.
 
-⭐ If you find Bootstrap Extra useful, consider giving the repository a star!
+⭐ If you find Bootstrap Extra useful, please consider giving this repository a star!
 
-**GitHub:** https://github.com/IrfanGhuori
+**GitHub:** [IrfanGhuori](https://github.com/IrfanGhuori)
+
+**Project:** [Bootstrap Extra](https://github.com/IrfanGhuori/bootstrap-extra)
+
+**Live Demo:** [Try Bootstrap Extra](https://irfanghuori.github.io/bootstrap-extra/)
